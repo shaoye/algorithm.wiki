@@ -13,3 +13,9 @@
 * [Flatten Binary Tree to Linked List](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%23117%20Flatten%20Binary%20Tree%20to%20Linked%20List.py)
 
 ### Iterative Approach
+
+1. What previous value (state) to store
+2. When to use the stored value
+3. When to update the stored value
+
+* [Binary Tree Inorder Traversal](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%2394%20Binary%20Tree%20Inorder%20Traversal.py#L24)
