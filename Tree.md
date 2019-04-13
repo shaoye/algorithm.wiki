@@ -19,3 +19,12 @@
 3. When to update the stored value
 
 * [Binary Tree Inorder Traversal](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%2394%20Binary%20Tree%20Inorder%20Traversal.py#L24)
+
+### Traverse
+
+* Pre-order
+* [In-order](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%2394%20Binary%20Tree%20Inorder%20Traversal.py)
+  > https://leetcode.com/problems/binary-tree-inorder-traversal
+* Post-order
+* [Level-order](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%23102%20Binary%20Tree%20Level%20Order%20Traversal.py)
+  > https://leetcode.com/problems/binary-tree-level-order-traversal
