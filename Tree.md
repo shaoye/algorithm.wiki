@@ -25,6 +25,7 @@
 * Pre-order
 * [In-order](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%2394%20Binary%20Tree%20Inorder%20Traversal.py)
   > https://leetcode.com/problems/binary-tree-inorder-traversal
-* Post-order
+* [Post-order](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%23145%20Binary%20Tree%20Postorder%20Traversal.py#L13-L20)
+  > https://leetcode.com/problems/binary-tree-postorder-traversal
 * [Level-order](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%23102%20Binary%20Tree%20Level%20Order%20Traversal.py)
   > https://leetcode.com/problems/binary-tree-level-order-traversal
