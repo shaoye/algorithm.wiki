@@ -12,7 +12,7 @@
 
 * [Flatten Binary Tree to Linked List](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%23117%20Flatten%20Binary%20Tree%20to%20Linked%20List.py)
 
-* [Maximum Depth of Binary Tree](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%23104%20Maximum%20Depth%20of%20Binary%20Tree.py)
+* [Maximum & Minimum Depth of Binary Tree](https://github.com/shaoye/algorithm/blob/master/leetcode/tree/%23104%26111%20Maximum%20%26Minimum%20Depth%20of%20Binary%20Tree.py)
 
 ### Iterative Approach
 
